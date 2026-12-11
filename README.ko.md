@@ -1,0 +1,123 @@
+<p align="center">
+  <img src="assets/banner.png" alt="AI-Chan Pet 배너" width="100%">
+</p>
+
+<h1 align="center">AI-Chan Pet</h1>
+
+<p align="center">
+  <a href="README.md">English</a> · <b>한국어</b>
+</p>
+
+<p align="center">
+  AI 비서 캐릭터 4종(클짱 안경/노안경 포함 총 5가지 버전) 데스크톱 펫 에셋 모음입니다.<br>
+  <b>범용 애니메이션 WebP</b>(동작별 최대 8프레임)와 <b>지피티 펫(GPT Pet) 57프레임 스프라이트 시트</b>, 그리고 한국어 페르소나 프롬프트를 함께 제공합니다.
+</p>
+
+---
+
+## 캐릭터 목록
+
+> 아래 미리보기는 각 캐릭터의 `animations/` 폴더에 들어 있는 실제 범용 애니메이션 `.webp` 파일입니다.
+
+| 캐릭터 | 대기 (Idle) | 환호 (Cheer) | 폴더 |
+| :---: | :---: | :---: | :--- |
+| **Gem-Chan** (젬짱) | <img src="Gem-Chan%28%EC%A0%AC%EC%A7%B1%29/animations/1_idle_%EB%8C%80%EA%B8%B0.webp" width="120" alt="젬짱 대기"> | <img src="Gem-Chan%28%EC%A0%AC%EC%A7%B1%29/animations/5_cheer_%ED%99%98%ED%98%B8.webp" width="120" alt="젬짱 환호"> | [`Gem-Chan(젬짱)`](Gem-Chan%28%EC%A0%AC%EC%A7%B1%29) |
+| **GP-Chan** (짚짱) | <img src="GP-Chan%28%EC%A7%9A%EC%A7%B1%29/animations/1_idle_%EB%8C%80%EA%B8%B0.webp" width="120" alt="짚짱 대기"> | <img src="GP-Chan%28%EC%A7%9A%EC%A7%B1%29/animations/5_cheer_%ED%99%98%ED%98%B8.webp" width="120" alt="짚짱 환호"> | [`GP-Chan(짚짱)`](GP-Chan%28%EC%A7%9A%EC%A7%B1%29) |
+| **Cl-Chan** (클짱 · 안경) | <img src="Cl-Chan%28%ED%81%B4%EC%A7%B1%29/glasses/animations/1_idle_%EB%8C%80%EA%B8%B0.webp" width="120" alt="클짱 안경 대기"> | <img src="Cl-Chan%28%ED%81%B4%EC%A7%B1%29/glasses/animations/5_cheer_%ED%99%98%ED%98%B8.webp" width="120" alt="클짱 안경 환호"> | [`Cl-Chan(클짱)/glasses`](Cl-Chan%28%ED%81%B4%EC%A7%B1%29/glasses) |
+| **Cl-Chan** (클짱 · 노안경) | <img src="Cl-Chan%28%ED%81%B4%EC%A7%B1%29/no-glasses/animations/1_idle_%EB%8C%80%EA%B8%B0.webp" width="120" alt="클짱 노안경 대기"> | <img src="Cl-Chan%28%ED%81%B4%EC%A7%B1%29/no-glasses/animations/5_cheer_%ED%99%98%ED%98%B8.webp" width="120" alt="클짱 노안경 환호"> | [`Cl-Chan(클짱)/no-glasses`](Cl-Chan%28%ED%81%B4%EC%A7%B1%29/no-glasses) |
+| **Deep-Chan** (딥식짱) | <img src="Deep-Chan%28%EB%94%A5%EC%8B%9D%EC%A7%B1%29/animations/1_idle_%EB%8C%80%EA%B8%B0.webp" width="120" alt="딥식짱 대기"> | <img src="Deep-Chan%28%EB%94%A5%EC%8B%9D%EC%A7%B1%29/animations/5_cheer_%ED%99%98%ED%98%B8.webp" width="120" alt="딥식짱 환호"> | [`Deep-Chan(딥식짱)`](Deep-Chan%28%EB%94%A5%EC%8B%9D%EC%A7%B1%29) |
+
+---
+
+## 9가지 공통 모션
+
+모든 캐릭터에 동일한 번호의 9가지 모션이 포함되어 있습니다.
+
+<p align="center">
+  <img src="assets/motions-preview.png" alt="9가지 모션 미리보기" width="100%">
+</p>
+
+1. `1_idle_대기` — 기본 대기
+2. `2_run_right_오른쪽이동` — 오른쪽 이동
+3. `3_run_left_왼쪽이동` — 왼쪽 이동
+4. `4_message_메시지` — 인사 · 알림
+5. `5_cheer_환호` — 환호
+6. `6_react_반응` — 반응 · 수줍음
+7. `7_sleep_졸림` — 졸림 · 휴식
+8. `8_typing_작업중` — 작업 중
+9. `9_waiting_생각중` — 생각 중 · 대기
+
+---
+
+## 두 가지 버전 안내 (`animations/` vs `gpt-pet/`)
+
+> **참고:** 범용 애니메이션(`animations/`)과 지피티 펫(`gpt-pet/`)은 **파일 형식과 동작별 프레임 수가 서로 다릅니다.** 사용하는 앱이나 환경에 맞는 폴더를 골라 사용하세요.
+
+| 구분 | 폴더 | 해상도 · 형식 | 프레임 수 | 추천 용도 |
+| :--- | :--- | :--- | :--- | :--- |
+| **범용 애니메이션** | `animations/*.webp` | `208 × 208` 투명 RGBA (개별 루프 WebP 9개) | 동작별 최대 8프레임 (젬짱 62f / 짚짱 65f / 클짱 67f / 딥식짱 67f) | 일반 데스크톱 펫, 웹 위젯, 방송 오버레이, 커스텀 봇 등 범용 활용 |
+| **지피티 펫 규격** | `gpt-pet/` (`spritesheet.webp`, `spritesheet.png`, `pet.json`) | `1536 × 1872` 투명 RGBA (`192 × 208` × 8열 × 9행) | **57프레임** `[6, 8, 8, 4, 5, 8, 6, 6, 6]` + 미사용 투명 15칸 | 지피티 펫(GPT Pet) 규격 바로 불러오기용 |
+
+### 동작별 프레임 수 비교
+
+| 모션 | 지피티 펫 (`gpt-pet`) | 젬짱 (`animations`) | 짚짱 (`animations`) | 클짱 (`animations`) | 딥식짱 (`animations`) |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| 1. 대기 | 6 | 5 | 7 | 5 | 5 |
+| 2. 오른쪽 이동 | 8 | 8 | 8 | 8 | 8 |
+| 3. 왼쪽 이동 | 8 | 8 | 8 | 8 | 8 |
+| 4. 인사 · 메시지 | 4 | 8 | 8 | 8 | 8 |
+| 5. 환호 | 5 | 4 | 8 | 8 | 8 |
+| 6. 반응 | 8 | 8 | 6 | 6 | 6 |
+| 7. 졸림 | 6 | 8 | 8 | 8 | 8 |
+| 8. 작업 중 | 6 | 8 | 8 | 8 | 8 |
+| 9. 생각 중 | 6 | 5 | 4 | 8 | 8 |
+| **합계** | **57** | **62** | **65** | **67** | **67** |
+
+---
+
+## 한국어 페르소나 파일 (`PERSONA.md`)
+
+각 캐릭터 폴더에는 한국어 페르소나 문서 2종이 함께 들어 있습니다.
+- `<캐릭터> PERSONA.md` — 기본 성격 및 말투 가이드
+- `<캐릭터> 말투강화 PERSONA.md` — 어미·추임새·상황별 반응 예시까지 세밀하게 다듬은 말투 강화 버전
+
+한국어 사용자분들이 **AI의 말투와 성격을 캐릭터에 맞게 교정하고 싶을 때** 사용하시면 됩니다. 사용하는 AI 도구의 시스템 프롬프트, 맞춤 지침(Custom Instructions), 또는 페르소나 설정란에 내용을 그대로 복사해 붙여 넣어 보세요.
+
+---
+
+## 폴더 구조
+
+```text
+AI-Chan Pet/
+├── assets/                          # README용 배너 및 모션 미리보기 이미지
+├── preview.html                     # 로컬 비교 미리보기 (범용 WebP vs 지피티 펫)
+├── Gem-Chan(젬짱)/
+│   ├── master.png                   # 고해상도 투명 배경 마스터 일러스트
+│   ├── animations/                  # 범용 애니메이션 WebP 9종 (208x208)
+│   ├── gpt-pet/                     # 지피티 펫 57프레임 시트 (.webp, .png) 및 pet.json
+│   ├── 젬짱 PERSONA.md              # 한국어 페르소나 프롬프트 (기본)
+│   └── 젬짱 말투강화 PERSONA.md     # 한국어 페르소나 프롬프트 (말투 강화)
+├── GP-Chan(짚짱)/
+│   ├── master.png
+│   ├── animations/
+│   ├── gpt-pet/
+│   ├── 짚짱 PERSONA.md
+│   └── 짚짱 말투강화 PERSONA.md
+├── Cl-Chan(클짱)/
+│   ├── glasses/                     # 안경 버전 (master.png, animations/, gpt-pet/)
+│   ├── no-glasses/                  # 노안경 버전 (master.png, animations/, gpt-pet/)
+│   ├── 클짱 PERSONA.md
+│   └── 클짱 말투강화 PERSONA.md
+└── Deep-Chan(딥식짱)/
+    ├── master.png
+    ├── animations/
+    ├── gpt-pet/
+    ├── 딥식짱 PERSONA.md
+    └── 딥식짱 말투강화 PERSONA.md
+```
+
+---
+
+## 로컬 비교 미리보기
+
+저장소를 내려받은 뒤 `preview.html`을 브라우저에서 열면 5가지 캐릭터 버전을 탭으로 전환하며 **범용 WebP(왼쪽)**와 **지피티 펫 57프레임 시트(오른쪽)**를 나란히 비교할 수 있습니다. (배경 전환, 재생 속도, 일시정지, 1프레임씩 이동, 중심선 가이드 지원)
