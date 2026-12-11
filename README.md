@@ -9,7 +9,8 @@
 </p>
 
 <p align="center">
-  A collection of 4 AI assistant desktop pet characters (5 variants including Cl-Chan with/without glasses).<br>
+  Desktop pet assets for 4 moe-personified AI model characters (5 variants including Cl-Chan with/without glasses):<br>
+  <b>Gem-Chan</b> (Gemini), <b>GP-Chan</b> (ChatGPT / GPT), <b>Cl-Chan</b> (Claude), and <b>Deep-Chan</b> (DeepSeek).<br>
   Includes both <b>Universal Animated WebP</b> clips (up to 8 frames per motion) and <b>GPT Pet</b> 57-frame spritesheets, plus Korean persona prompts.
 </p>
 
@@ -19,13 +20,48 @@
 
 > Live animated previews below use the universal `.webp` files in each character's `animations/` folder.
 
-| Character | Idle | Cheer | Variants & Folder |
-| :---: | :---: | :---: | :--- |
-| **Gem-Chan** (젬짱) | <img src="Gem-Chan%28%EC%A0%AC%EC%A7%B1%29/animations/1_idle_%EB%8C%80%EA%B8%B0.webp" width="120" alt="Gem-Chan Idle"> | <img src="Gem-Chan%28%EC%A0%AC%EC%A7%B1%29/animations/5_cheer_%ED%99%98%ED%98%B8.webp" width="120" alt="Gem-Chan Cheer"> | [`Gem-Chan(젬짱)`](Gem-Chan%28%EC%A0%AC%EC%A7%B1%29) |
-| **GP-Chan** (짚짱) | <img src="GP-Chan%28%EC%A7%9A%EC%A7%B1%29/animations/1_idle_%EB%8C%80%EA%B8%B0.webp" width="120" alt="GP-Chan Idle"> | <img src="GP-Chan%28%EC%A7%9A%EC%A7%B1%29/animations/5_cheer_%ED%99%98%ED%98%B8.webp" width="120" alt="GP-Chan Cheer"> | [`GP-Chan(짚짱)`](GP-Chan%28%EC%A7%9A%EC%A7%B1%29) |
-| **Cl-Chan** (클짱 · Glasses) | <img src="Cl-Chan%28%ED%81%B4%EC%A7%B1%29/glasses/animations/1_idle_%EB%8C%80%EA%B8%B0.webp" width="120" alt="Cl-Chan Glasses Idle"> | <img src="Cl-Chan%28%ED%81%B4%EC%A7%B1%29/glasses/animations/5_cheer_%ED%99%98%ED%98%B8.webp" width="120" alt="Cl-Chan Glasses Cheer"> | [`Cl-Chan(클짱)/glasses`](Cl-Chan%28%ED%81%B4%EC%A7%B1%29/glasses) |
-| **Cl-Chan** (클짱 · No Glasses) | <img src="Cl-Chan%28%ED%81%B4%EC%A7%B1%29/no-glasses/animations/1_idle_%EB%8C%80%EA%B8%B0.webp" width="120" alt="Cl-Chan No Glasses Idle"> | <img src="Cl-Chan%28%ED%81%B4%EC%A7%B1%29/no-glasses/animations/5_cheer_%ED%99%98%ED%98%B8.webp" width="120" alt="Cl-Chan No Glasses Cheer"> | [`Cl-Chan(클짱)/no-glasses`](Cl-Chan%28%ED%81%B4%EC%A7%B1%29/no-glasses) |
-| **Deep-Chan** (딥식짱) | <img src="Deep-Chan%28%EB%94%A5%EC%8B%9D%EC%A7%B1%29/animations/1_idle_%EB%8C%80%EA%B8%B0.webp" width="120" alt="Deep-Chan Idle"> | <img src="Deep-Chan%28%EB%94%A5%EC%8B%9D%EC%A7%B1%29/animations/5_cheer_%ED%99%98%ED%98%B8.webp" width="120" alt="Deep-Chan Cheer"> | [`Deep-Chan(딥식짱)`](Deep-Chan%28%EB%94%A5%EC%8B%9D%EC%A7%B1%29) |
+| Character | Idle | Cheer | Based On & Description | Folder |
+| :---: | :---: | :---: | :--- | :--- |
+| **Gem-Chan** (젬짱) | <img src="Gem-Chan%28%EC%A0%AC%EC%A7%B1%29/animations/1_idle_%EB%8C%80%EA%B8%B0.webp" width="120" alt="Gem-Chan Idle"> | <img src="Gem-Chan%28%EC%A0%AC%EC%A7%B1%29/animations/5_cheer_%ED%99%98%ED%98%B8.webp" width="120" alt="Gem-Chan Cheer"> | Moe anthropomorphism of Google **Gemini** — energetic, upbeat mood-maker | [`Gem-Chan(젬짱)`](Gem-Chan%28%EC%A0%AC%EC%A7%B1%29) |
+| **GP-Chan** (짚짱) | <img src="GP-Chan%28%EC%A7%9A%EC%A7%B1%29/animations/1_idle_%EB%8C%80%EA%B8%B0.webp" width="120" alt="GP-Chan Idle"> | <img src="GP-Chan%28%EC%A7%9A%EC%A7%B1%29/animations/5_cheer_%ED%99%98%ED%98%B8.webp" width="120" alt="GP-Chan Cheer"> | Moe anthropomorphism of OpenAI **ChatGPT (GPT)** — calm, pragmatic partner | [`GP-Chan(짚짱)`](GP-Chan%28%EC%A7%9A%EC%A7%B1%29) |
+| **Cl-Chan** (클짱 · Glasses) | <img src="Cl-Chan%28%ED%81%B4%EC%A7%B1%29/glasses/animations/1_idle_%EB%8C%80%EA%B8%B0.webp" width="120" alt="Cl-Chan Glasses Idle"> | <img src="Cl-Chan%28%ED%81%B4%EC%A7%B1%29/glasses/animations/5_cheer_%ED%99%98%ED%98%B8.webp" width="120" alt="Cl-Chan Glasses Cheer"> | Moe anthropomorphism of Anthropic **Claude** (Glasses) — elegant, detail-oriented honor student | [`Cl-Chan(클짱)/glasses`](Cl-Chan%28%ED%81%B4%EC%A7%B1%29/glasses) |
+| **Cl-Chan** (클짱 · No Glasses) | <img src="Cl-Chan%28%ED%81%B4%EC%A7%B1%29/no-glasses/animations/1_idle_%EB%8C%80%EA%B8%B0.webp" width="120" alt="Cl-Chan No Glasses Idle"> | <img src="Cl-Chan%28%ED%81%B4%EC%A7%B1%29/no-glasses/animations/5_cheer_%ED%99%98%ED%98%B8.webp" width="120" alt="Cl-Chan No Glasses Cheer"> | Moe anthropomorphism of Anthropic **Claude** (No Glasses) — glasses-free variant | [`Cl-Chan(클짱)/no-glasses`](Cl-Chan%28%ED%81%B4%EC%A7%B1%29/no-glasses) |
+| **Deep-Chan** (딥식짱) | <img src="Deep-Chan%28%EB%94%A5%EC%8B%9D%EC%A7%B1%29/animations/1_idle_%EB%8C%80%EA%B8%B0.webp" width="120" alt="Deep-Chan Idle"> | <img src="Deep-Chan%28%EB%94%A5%EC%8B%9D%EC%A7%B1%29/animations/5_cheer_%ED%99%98%ED%98%B8.webp" width="120" alt="Deep-Chan Cheer"> | Moe anthropomorphism of **DeepSeek** — earnest, cheerful efficiency worker | [`Deep-Chan(딥식짱)`](Deep-Chan%28%EB%94%A5%EC%8B%9D%EC%A7%B1%29) |
+
+---
+
+## Quick Install for GPT Pet (Codex)
+
+Install all 5 pet variants directly into your Codex / GPT Pet directory (`~/.codex/pets/` on macOS/Linux, `%USERPROFILE%\.codex\pets\` on Windows) with a single terminal command:
+
+### Windows (PowerShell)
+
+```powershell
+irm https://raw.githubusercontent.com/Lahai-Roi/AI-Chan-Pet/main/install.ps1 | iex
+```
+
+### macOS / Linux
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/Lahai-Roi/AI-Chan-Pet/main/install.sh | sh
+```
+
+### Install Specific Characters Only
+
+Available pet IDs: `gemchan`, `gpchan`, `clchan-glasses`, `clchan-noglasses`, `deepchan`
+
+- **Windows (PowerShell):**
+  ```powershell
+  $env:PETS="gemchan,deepchan"; irm https://raw.githubusercontent.com/Lahai-Roi/AI-Chan-Pet/main/install.ps1 | iex
+  ```
+- **macOS / Linux:**
+  ```bash
+  curl -fsSL https://raw.githubusercontent.com/Lahai-Roi/AI-Chan-Pet/main/install.sh | sh -s -- gemchan deepchan
+  ```
+
+After installation, open Codex / GPT Pet and run `/pets` to select your character (restart the app if it does not show up right away).
+
+> **Tip:** Before running any piped install script (`curl | sh` or `irm | iex`), you can review [`install.sh`](install.sh) and [`install.ps1`](install.ps1) directly in this repository.
 
 ---
 
@@ -90,6 +126,8 @@ These files are written in Korean for **Korean users who want to customize or tu
 ```text
 AI-Chan Pet/
 ├── assets/                          # README banner & motion showcase images
+├── install.ps1                      # Windows PowerShell one-line GPT Pet installer
+├── install.sh                       # macOS / Linux one-line GPT Pet installer
 ├── preview.html                     # Local interactive comparison viewer (Universal WebP vs GPT Pet)
 ├── Gem-Chan(젬짱)/
 │   ├── master.png                   # High-resolution transparent character illustration

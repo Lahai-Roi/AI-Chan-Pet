@@ -9,7 +9,8 @@
 </p>
 
 <p align="center">
-  AI 비서 캐릭터 4종(클짱 안경/노안경 포함 총 5가지 버전) 데스크톱 펫 에셋 모음입니다.<br>
+  대표 AI 모델 4종을 모에화한 데스크톱 펫 에셋 모음입니다 (클짱 안경/노안경 포함 총 5가지 버전).<br>
+  <b>제미나이(Gemini)</b>의 젬짱, <b>챗GPT(ChatGPT)</b>의 짚짱, <b>클로드(Claude)</b>의 클짱, <b>딥시크(DeepSeek)</b>의 딥식짱!<br>
   <b>범용 애니메이션 WebP</b>(동작별 최대 8프레임)와 <b>지피티 펫(GPT Pet) 57프레임 스프라이트 시트</b>, 그리고 한국어 페르소나 프롬프트를 함께 제공합니다.
 </p>
 
@@ -19,13 +20,48 @@
 
 > 아래 미리보기는 각 캐릭터의 `animations/` 폴더에 들어 있는 실제 범용 애니메이션 `.webp` 파일입니다.
 
-| 캐릭터 | 대기 (Idle) | 환호 (Cheer) | 폴더 |
-| :---: | :---: | :---: | :--- |
-| **Gem-Chan** (젬짱) | <img src="Gem-Chan%28%EC%A0%AC%EC%A7%B1%29/animations/1_idle_%EB%8C%80%EA%B8%B0.webp" width="120" alt="젬짱 대기"> | <img src="Gem-Chan%28%EC%A0%AC%EC%A7%B1%29/animations/5_cheer_%ED%99%98%ED%98%B8.webp" width="120" alt="젬짱 환호"> | [`Gem-Chan(젬짱)`](Gem-Chan%28%EC%A0%AC%EC%A7%B1%29) |
-| **GP-Chan** (짚짱) | <img src="GP-Chan%28%EC%A7%9A%EC%A7%B1%29/animations/1_idle_%EB%8C%80%EA%B8%B0.webp" width="120" alt="짚짱 대기"> | <img src="GP-Chan%28%EC%A7%9A%EC%A7%B1%29/animations/5_cheer_%ED%99%98%ED%98%B8.webp" width="120" alt="짚짱 환호"> | [`GP-Chan(짚짱)`](GP-Chan%28%EC%A7%9A%EC%A7%B1%29) |
-| **Cl-Chan** (클짱 · 안경) | <img src="Cl-Chan%28%ED%81%B4%EC%A7%B1%29/glasses/animations/1_idle_%EB%8C%80%EA%B8%B0.webp" width="120" alt="클짱 안경 대기"> | <img src="Cl-Chan%28%ED%81%B4%EC%A7%B1%29/glasses/animations/5_cheer_%ED%99%98%ED%98%B8.webp" width="120" alt="클짱 안경 환호"> | [`Cl-Chan(클짱)/glasses`](Cl-Chan%28%ED%81%B4%EC%A7%B1%29/glasses) |
-| **Cl-Chan** (클짱 · 노안경) | <img src="Cl-Chan%28%ED%81%B4%EC%A7%B1%29/no-glasses/animations/1_idle_%EB%8C%80%EA%B8%B0.webp" width="120" alt="클짱 노안경 대기"> | <img src="Cl-Chan%28%ED%81%B4%EC%A7%B1%29/no-glasses/animations/5_cheer_%ED%99%98%ED%98%B8.webp" width="120" alt="클짱 노안경 환호"> | [`Cl-Chan(클짱)/no-glasses`](Cl-Chan%28%ED%81%B4%EC%A7%B1%29/no-glasses) |
-| **Deep-Chan** (딥식짱) | <img src="Deep-Chan%28%EB%94%A5%EC%8B%9D%EC%A7%B1%29/animations/1_idle_%EB%8C%80%EA%B8%B0.webp" width="120" alt="딥식짱 대기"> | <img src="Deep-Chan%28%EB%94%A5%EC%8B%9D%EC%A7%B1%29/animations/5_cheer_%ED%99%98%ED%98%B8.webp" width="120" alt="딥식짱 환호"> | [`Deep-Chan(딥식짱)`](Deep-Chan%28%EB%94%A5%EC%8B%9D%EC%A7%B1%29) |
+| 캐릭터 | 대기 (Idle) | 환호 (Cheer) | 캐릭터 소개 | 폴더 |
+| :---: | :---: | :---: | :--- | :--- |
+| **Gem-Chan** (젬짱) | <img src="Gem-Chan%28%EC%A0%AC%EC%A7%B1%29/animations/1_idle_%EB%8C%80%EA%B8%B0.webp" width="120" alt="젬짱 대기"> | <img src="Gem-Chan%28%EC%A0%AC%EC%A7%B1%29/animations/5_cheer_%ED%99%98%ED%98%B8.webp" width="120" alt="젬짱 환호"> | Google **제미나이(Gemini)**를 모에화한 젬짱 — 활발하고 텐션 높은 분위기 담당 파트너 | [`Gem-Chan(젬짱)`](Gem-Chan%28%EC%A0%AC%EC%A7%B1%29) |
+| **GP-Chan** (짚짱) | <img src="GP-Chan%28%EC%A7%9A%EC%A7%B1%29/animations/1_idle_%EB%8C%80%EA%B8%B0.webp" width="120" alt="짚짱 대기"> | <img src="GP-Chan%28%EC%A7%9A%EC%A7%B1%29/animations/5_cheer_%ED%99%98%ED%98%B8.webp" width="120" alt="짚짱 환호"> | OpenAI **챗GPT(ChatGPT / GPT)**를 모에화한 짚짱 — 차분하고 현실적인 실무형 파트너 | [`GP-Chan(짚짱)`](GP-Chan%28%EC%A7%9A%EC%A7%B1%29) |
+| **Cl-Chan** (클짱 · 안경) | <img src="Cl-Chan%28%ED%81%B4%EC%A7%B1%29/glasses/animations/1_idle_%EB%8C%80%EA%B8%B0.webp" width="120" alt="클짱 안경 대기"> | <img src="Cl-Chan%28%ED%81%B4%EC%A7%B1%29/glasses/animations/5_cheer_%ED%99%98%ED%98%B8.webp" width="120" alt="클짱 안경 환호"> | Anthropic **클로드(Claude)**를 모에화한 클짱 (안경 버전) — 우아하고 꼼꼼한 완벽주의 우등생 | [`Cl-Chan(클짱)/glasses`](Cl-Chan%28%ED%81%B4%EC%A7%B1%29/glasses) |
+| **Cl-Chan** (클짱 · 노안경) | <img src="Cl-Chan%28%ED%81%B4%EC%A7%B1%29/no-glasses/animations/1_idle_%EB%8C%80%EA%B8%B0.webp" width="120" alt="클짱 노안경 대기"> | <img src="Cl-Chan%28%ED%81%B4%EC%A7%B1%29/no-glasses/animations/5_cheer_%ED%99%98%ED%98%B8.webp" width="120" alt="클짱 노안경 환호"> | Anthropic **클로드(Claude)**를 모에화한 클짱 (노안경 버전) — 안경 없는 버전 | [`Cl-Chan(클짱)/no-glasses`](Cl-Chan%28%ED%81%B4%EC%A7%B1%29/no-glasses) |
+| **Deep-Chan** (딥식짱) | <img src="Deep-Chan%28%EB%94%A5%EC%8B%9D%EC%A7%B1%29/animations/1_idle_%EB%8C%80%EA%B8%B0.webp" width="120" alt="딥식짱 대기"> | <img src="Deep-Chan%28%EB%94%A5%EC%8B%9D%EC%A7%B1%29/animations/5_cheer_%ED%99%98%ED%98%B8.webp" width="120" alt="딥식짱 환호"> | **딥시크(DeepSeek)**를 모에화한 딥식짱 — 해맑고 성실한 가성비 일꾼 | [`Deep-Chan(딥식짱)`](Deep-Chan%28%EB%94%A5%EC%8B%9D%EC%A7%B1%29) |
+
+---
+
+## 지피티 펫(Codex) 터미널 한 줄 등록
+
+터미널에 아래 명령어 한 줄만 실행하면 5가지 펫 버전이 지피티 펫 경로(Windows: `%USERPROFILE%\.codex\pets\`, macOS/Linux: `~/.codex/pets/`)에 한 번에 설치됩니다.
+
+### Windows (PowerShell)
+
+```powershell
+irm https://raw.githubusercontent.com/Lahai-Roi/AI-Chan-Pet/main/install.ps1 | iex
+```
+
+### macOS / Linux
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/Lahai-Roi/AI-Chan-Pet/main/install.sh | sh
+```
+
+### 원하는 캐릭터만 골라 설치하기
+
+사용 가능한 펫 ID: `gemchan`, `gpchan`, `clchan-glasses`, `clchan-noglasses`, `deepchan`
+
+- **Windows (PowerShell):**
+  ```powershell
+  $env:PETS="gemchan,deepchan"; irm https://raw.githubusercontent.com/Lahai-Roi/AI-Chan-Pet/main/install.ps1 | iex
+  ```
+- **macOS / Linux:**
+  ```bash
+  curl -fsSL https://raw.githubusercontent.com/Lahai-Roi/AI-Chan-Pet/main/install.sh | sh -s -- gemchan deepchan
+  ```
+
+설치가 끝나면 Codex / 지피티 펫에서 `/pets`를 실행해 원하는 캐릭터를 선택하세요. (바로 보이지 않으면 앱을 한 번 재시작해 주세요.)
+
+> **안내:** 스크립트 실행 전 저장소 내 [`install.ps1`](install.ps1) 및 [`install.sh`](install.sh) 내용을 직접 확인하실 수 있습니다.
 
 ---
 
@@ -90,6 +126,8 @@
 ```text
 AI-Chan Pet/
 ├── assets/                          # README용 배너 및 모션 미리보기 이미지
+├── install.ps1                      # Windows PowerShell 지피티 펫 원클릭 설치 스크립트
+├── install.sh                       # macOS / Linux 지피티 펫 원클릭 설치 스크립트
 ├── preview.html                     # 로컬 비교 미리보기 (범용 WebP vs 지피티 펫)
 ├── Gem-Chan(젬짱)/
 │   ├── master.png                   # 고해상도 투명 배경 마스터 일러스트
